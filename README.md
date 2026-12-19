@@ -1,2 +1,2 @@
 # cadipedia
-Cadipedia Web Pages
+Cadipedia Web Pages - providing personally used or interesting links
