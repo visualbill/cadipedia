@@ -77,29 +77,101 @@
   </style>
 </head>
 <body>
-  <h1>Global Vacuum Flange Standards</h1>
-  <button onclick="saveFile()">Download HTML</button>
-  <input id="q" onkeyup="filter()" placeholder="Filter standards (e.g., KF, ISO-K, CF)...">
-  <div id="items">
-    <div class="card"><h2>ISO-KF (ISO 2861)</h2><p>Quick-release clamps for DN10 to DN50 (30 mm to 75 mm OD) with O-ring centering rings.</p></div>
-    <div class="card"><h2>ISO-K & ISO-F (ISO 1609)</h2><p>Large clamped or bolted flanges from ISO 63 to ISO 630 (95 mm to 750 mm OD).</p></div>
-    <div class="card"><h2>ConFlat CF (ISO 3669)</h2><p>Bakeable UHV knife-edge flanges with copper gaskets from DN16 to DN250.</p></div>
+  <h1>Global Vacuum Flange Standards &amp; Manufacturer Cross-Reference</h1>
+  <div class="toolbar">
+    <button onclick="saveFile()">Download HTML File</button>
+    <input id="q" onkeyup="filter()" placeholder="Filter by size, standard, Nor-Cal, or MKS...">
   </div>
-  <h2>Reference Links</h2>
-  <ul>
-    <li><a href="https://www.iso.org/standard/79413.html">ISO 3669 Standard</a></li>
-    <li><a href="https://www.lesker.com/newweb/flanges/flanges_technicalnotes_iso_1.cfm">Lesker ISO Notes</a></li>
-    <li><a href="https://www.mbe-komponenten.de/service/flange-gasket/">MBE CF Dimensions</a></li>
-    <li><a href="https://ancorp.com/wp-content/catalog/01-ISO-Flanges-Fittings.pdf">ANCORP ISO Catalog</a></li>
-  </ul>
+
+  <section class="searchable">
+    <h2>Manufacturer Nomenclature Cross-Reference (Nor-Cal vs. MKS)</h2>
+    <table>
+      <thead>
+        <tr><th>Standard Family</th><th>Governing ISO</th><th>Nor-Cal Products (Pfeiffer)</th><th>MKS Instruments (HPS)</th><th>Vacuum &amp; Bakeout Limits</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>ISO-KF / NW / QF</td><td>ISO 2861 / DIN 28403</td><td>NW Series (e.g., NW-50B, NW-50F)</td><td>Series 31 (e.g., 100311700)</td><td>10⁻⁸–10⁻⁹ Torr | Up to 180–200 °C (FKM)</td></tr>
+        <tr><td>ISO-K (Clamped)</td><td>ISO 1609 / DIN 28404</td><td>ISO Series — "OF" (Optional Fastener)</td><td>Series 76 — "ISO-Mf" (Multi-fastener)</td><td>10⁻⁸ mbar (Elastomer) / 10⁻¹¹ mbar (Metal)</td></tr>
+        <tr><td>ISO-F (Bolted)</td><td>ISO 1609 / DIN 28404</td><td>ISO Series — "N" (Nonrotatable)</td><td>Series 76 — "ISO-Bf" (Bolted)</td><td>10⁻⁸ mbar (Elastomer) / 10⁻¹¹ mbar (Metal)</td></tr>
+        <tr><td>ConFlat (CF)</td><td>ISO 3669</td><td>CF Series (1.33" to 16.5" OD)</td><td>Series 88 (Del-Seal CF)</td><td>10⁻¹³ Torr (UHV) | Bakeable to 450 °C</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="searchable">
+    <h2>1. ISO-KF / NW Flanges &amp; Centering Rings (ISO 2861)</h2>
+    <table>
+      <thead>
+        <tr><th>Nominal Size</th><th>Aliases</th><th>Flange OD (mm)</th><th>Blank Thick (mm)</th><th>Clamp Size</th><th>AS568 O-Ring</th><th>O-Ring ID × CS (mm)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>DN 10</td><td>KF10, NW10, QF10</td><td>30</td><td>5</td><td>DN 10/16</td><td>-312</td><td>15.24 × 5.33</td></tr>
+        <tr><td>DN 16</td><td>KF16, NW16, QF16</td><td>30</td><td>5</td><td>DN 10/16</td><td>-314</td><td>18.29 × 5.33</td></tr>
+        <tr><td>DN 25</td><td>KF25, NW25, QF25</td><td>40</td><td>5</td><td>DN 20/25</td><td>-320</td><td>27.94 × 5.33</td></tr>
+        <tr><td>DN 40</td><td>KF40, NW40, QF40</td><td>55</td><td>5</td><td>DN 32/40</td><td>-326</td><td>40.64 × 5.33</td></tr>
+        <tr><td>DN 50</td><td>KF50, NW50, QF50</td><td>75</td><td>6</td><td>DN 50</td><td>-330</td><td>53.34 × 5.33</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="searchable">
+    <h2>2. ISO-K (Clamped) &amp; ISO-F (Bolted) Flanges (ISO 1609)</h2>
+    <table>
+      <thead>
+        <tr><th>Nominal Size</th><th>Centering Ring OD (mm)</th><th>ISO-K OD (mm)</th><th>ISO-K Clamps</th><th>ISO-F OD (mm)</th><th>ISO-F BCD (mm)</th><th>ISO-F Bolt Holes</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>ISO 63</td><td>70</td><td>95</td><td>3–4</td><td>130</td><td>110</td><td>4 × Ø9 mm</td></tr>
+        <tr><td>ISO 80</td><td>83</td><td>110</td><td>4–8</td><td>145</td><td>125</td><td>8 × Ø9 mm</td></tr>
+        <tr><td>ISO 100</td><td>102</td><td>130</td><td>4–8</td><td>165</td><td>145</td><td>8 × Ø9 mm</td></tr>
+        <tr><td>ISO 160</td><td>153</td><td>180</td><td>4–8</td><td>225</td><td>200</td><td>8 × Ø11 mm</td></tr>
+        <tr><td>ISO 200</td><td>213</td><td>240</td><td>6–12</td><td>285</td><td>260</td><td>12 × Ø11 mm</td></tr>
+        <tr><td>ISO 250</td><td>261</td><td>290</td><td>6–12</td><td>335</td><td>310</td><td>12 × Ø11 mm</td></tr>
+        <tr><td>ISO 320</td><td>318</td><td>370</td><td>8–12</td><td>425</td><td>395</td><td>12 × Ø14 mm</td></tr>
+        <tr><td>ISO 400</td><td>400</td><td>450</td><td>8–16</td><td>510</td><td>480</td><td>16 × Ø14 mm</td></tr>
+        <tr><td>ISO 500</td><td>501</td><td>550</td><td>12–16</td><td>610</td><td>580</td><td>16 × Ø14 mm</td></tr>
+        <tr><td>ISO 630</td><td>651</td><td>690</td><td>14–18</td><td>750</td><td>720</td><td>20 × Ø14 mm</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="searchable">
+    <h2>3. ConFlat (CF) UHV Flanges (ISO 3669)</h2>
+    <table>
+      <thead>
+        <tr><th>Nominal Size</th><th>Imperial OD</th><th>Metric OD (mm)</th><th>Thickness (mm)</th><th>Bolt Circle (mm)</th><th>Bolt Holes</th><th>Copper Gasket OD × ID (mm)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>DN 16 CF</td><td>1.33"</td><td>33.8</td><td>7.0</td><td>27.0</td><td>6 × Ø4.4 mm</td><td>21.3 × 16.2</td></tr>
+        <tr><td>DN 40 CF</td><td>2.75"</td><td>69.9</td><td>12.5</td><td>58.7</td><td>6 × Ø6.8 mm</td><td>48.2 × 39.2</td></tr>
+        <tr><td>DN 63 CF</td><td>4.50"</td><td>114.3</td><td>17.0</td><td>92.2</td><td>8 × Ø8.4 mm</td><td>82.4 × 72.0</td></tr>
+        <tr><td>DN 100 CF</td><td>6.00"</td><td>152.4</td><td>19.5</td><td>130.3</td><td>16 × Ø8.4 mm</td><td>120.5 × 101.7</td></tr>
+        <tr><td>DN 160 CF</td><td>8.00"</td><td>203.2</td><td>21.0</td><td>181.0</td><td>20 × Ø8.4 mm</td><td>171.3 × 152.5</td></tr>
+        <tr><td>DN 200 CF</td><td>10.00"</td><td>254.0</td><td>24.0</td><td>231.8</td><td>24 × Ø8.4 mm</td><td>222.1 × 203.3</td></tr>
+        <tr><td>DN 250 CF</td><td>12.00"</td><td>304.8</td><td>24.0</td><td>284.0</td><td>32 × Ø8.4 mm</td><td>272.9 × 254.2</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="searchable">
+    <h2>Manufacturer Catalogs &amp; Standards Links</h2>
+    <ul>
+      <li><strong>Nor-Cal Products (Pfeiffer):</strong> <a href="https://www.n-c.com/vacuum-flanges-fittings/bored-blank-flanges/iso-kf-nw" target="_blank">ISO-KF (NW) Flanges</a> | <a href="https://nor-cal-uk.squarespace.com/s/nor-cal-iso-flanges.pdf" target="_blank">ISO-63 to ISO-500 Flanges PDF</a> | <a href="https://www.idealvac.com/files/cataloghelpfiles/Nor-Cal-Products-Flanges-and-Fittings.pdf" target="_blank">Full Flanges &amp; Fittings Catalog PDF</a></li>
+      <li><strong>MKS Instruments (HPS):</strong> <a href="https://www.mks.com/c/iso-kf-vacuum-flanges" target="_blank">ISO-KF Vacuum Flanges</a> | <a href="https://api.p1.mks.com/mam/celum/celum_assets/resources/isokf.pdf" target="_blank">Series 31 ISO-KF Catalog PDF</a> | <a href="https://www.idealvac.com/files/manuals/MKS-Series_76.pdf" target="_blank">Series 76 ISO-Universal Catalog PDF</a></li>
+      <li><strong>Standards &amp; Technical Notes:</strong> <a href="https://iso.org" target="_blank">ISO 3669:2020 Standard</a> | <a href="https://lesker.com" target="_blank">Kurt J. Lesker ISO Technical Notes</a> | <a href="https://mbe-komponenten.de" target="_blank">MBE-Komponenten CF Dimensions</a> | <a href="https://ancorp.com" target="_blank">ANCORP ISO Flanges PDF</a></li>
+    </ul>
+  </section>
+
   <script>
     function filter() {
       const val = document.getElementById('q').value.toLowerCase();
-      document.querySelectorAll('.card').forEach(c => c.style.display = c.innerText.toLowerCase().includes(val) ? '' : 'none');
+      document.querySelectorAll('tbody tr').forEach(row => {
+        row.style.display = row.innerText.toLowerCase().includes(val) ? '' : 'none';
+      });
     }
     function saveFile() {
       const blob = new Blob([document.documentElement.outerHTML], {type: 'text/html'});
-      const a = Object.assign(document.createElement('a'), {href: URL.createObjectURL(blob), download: 'vacuum_standards.html'});
+      const a = Object.assign(document.createElement('a'), {href: URL.createObjectURL(blob), download: 'vacuum_flange_standards.html'});
       a.click();
     }
   </script>
