@@ -8,4 +8,4 @@ permalink: /
 - [Flanges]({{ '/flanges.html' | relative_url }})
 - [Vacuum Flanges]({{ '/vacuum_flanges.html' | relative_url }})
 - [Semiconductor Wafer Product Types and Applications]({{ '/wafer_types.html' | relative_url }})
-- [Cheat Sheets](https://unitcheatsheet.com/cheatsheets/)
+- <a href="https://unitcheatsheet.com/cheatsheets/" target="_blank" rel="noopener noreferrer">Cheat Sheets</a>
