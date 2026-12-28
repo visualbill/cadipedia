@@ -1,0 +1,26 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+.site-nav {
+  margin: 0 0 20px;
+  padding: 0 0 12px;
+  border-bottom: 1px solid #aaa;
+}
+
+.site-nav a {
+  display: inline-block;
+  margin: 0 12px 6px 0;
+  font-weight: 700;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin: 0 0 20px;
+}
+
+.table-wrap table {
+  margin: 0;
+  min-width: 640px;
+}
