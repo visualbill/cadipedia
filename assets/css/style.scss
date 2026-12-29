@@ -3,6 +3,41 @@
 
 @import "{{ site.theme }}";
 
+header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+header .site-portrait {
+  display: block;
+  flex: 0 0 auto;
+  height: 72px;
+  width: 72px;
+  object-fit: cover;
+}
+
+header .header-text {
+  min-width: 0;
+  padding-right: 100px;
+}
+
+header .header-text p {
+  width: auto;
+  max-width: 300px;
+}
+
+header ul {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+@media print, screen and (max-width: 580px) {
+  header .header-text {
+    padding-right: 0;
+  }
+}
+
 .site-nav {
   margin: 0 0 20px;
   padding: 0 0 12px;
